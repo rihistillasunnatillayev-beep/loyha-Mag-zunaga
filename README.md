@@ -1,1 +1,1 @@
-# loyha-Mag-zunaga
+# loyha-Shokirova
